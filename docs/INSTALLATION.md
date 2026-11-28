@@ -8,7 +8,7 @@
 
 ## Requirements
 
-- PHP **8.2** to **8.5** (`>=8.2 <8.6`).
+- PHP **8.2** to **8.6** (`>=8.2 <8.7`).
 - No other runtime dependency: no Doctrine, no Symfony.
 
 ## Install
