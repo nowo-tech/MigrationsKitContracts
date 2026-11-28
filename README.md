@@ -23,7 +23,7 @@ This bundle is **FrankenPHP worker mode friendly**.
 composer require nowo-tech/migrations-kit-contracts
 ```
 
-PHP 8.2 to 8.5, no other dependency. Details: [Installation](docs/INSTALLATION.md).
+PHP 8.2 to 8.6, no other dependency. Details: [Installation](docs/INSTALLATION.md).
 
 ## Why a positive list
 

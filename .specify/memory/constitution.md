@@ -15,7 +15,7 @@ Every production file under `src/` must appear in `specs/001-baseline/code-inven
 GitHub Spec Kit is initialized with **Cursor Agent** (`cursor-agent`). Skills live in `.cursor/skills/speckit-*`.
 
 ### V. Plain PHP library
-Follow the declared PHP range in `composer.json` (`>=8.2 <8.6`). No Symfony dependency; FrankenPHP worker mode with kernel reset off must keep working (no static or cross-request state).
+Follow the declared PHP range in `composer.json` (`>=8.2 <8.7`). No Symfony dependency; FrankenPHP worker mode with kernel reset off must keep working (no static or cross-request state).
 
 ## Governance
 Amendments update this file, the baseline spec when principles affect behavior, and `CHANGELOG.md` when consumer-visible.

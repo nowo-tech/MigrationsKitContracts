@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- PHP 8.6 support in CI (stable, no allowed failures): `composer.json` allows PHP below 8.7 (was below 8.6) and a forward-compatibility workflow runs the suite on PHP 8.6.
 - No change under `src/`: repository tooling and documentation aligned with the nowo-tech package requirements
   (REQ compliance sweep 2026-11-16).
 - Development: Docker image + `docker-compose.yml`, root `Makefile` (`release-check`, `setup-hooks`, `igor`, …),
