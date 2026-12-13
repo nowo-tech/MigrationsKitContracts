@@ -3,9 +3,18 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 1.0.1](#to-101)
 - [1.0.0](#100)
 
 ## Unreleased
+
+## To 1.0.1
+
+From **1.0.0**:
+
+```bash
+composer update nowo-tech/migrations-kit-contracts
+```
 
 Nothing to do: tooling, documentation and test layout only (no change under `src/`).
 
