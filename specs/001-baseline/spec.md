@@ -4,7 +4,8 @@
 **Status**: Active  
 
 **Package**: `nowo-tech/migrations-kit-contracts`  
-**Code inventory**: [`code-inventory.md`](code-inventory.md)
+**Code inventory**: [`code-inventory.md`](code-inventory.md)  
+**Integrator specification**: [`docs/SPEC-DRIVEN-DEVELOPMENT.md`](../../docs/SPEC-DRIVEN-DEVELOPMENT.md) (integrator docs: [installation](../../docs/INSTALLATION.md), [configuration](../../docs/CONFIGURATION.md), [usage](../../docs/USAGE.md))
 
 ---
 
@@ -52,6 +53,19 @@ count as failures.
 - **FR-COL-003**: `ExactKeyColumns` — immutable fixed list implementing the interface (re-indexed `list`).
 - **FR-COL-004**: `ExactKeyStatus` — `ok`, `fallback`, `fail`, `missing`, `skipped`, `ignored`; `isFailure()` true
   for `fail` and `missing` only.
+
+---
+
+## Key entities
+
+- **`ExactKeyColumn`**: one declared column, with table, owner, purpose, condition and whether it is active.
+- **`ExactKeyColumns`**: a fixed list of declarations.
+- **`ExactKeyStatus`**: the outcome of the check of one column.
+
+## Assumptions
+
+- A checker in the host application (for example MigrationsKitBundle) reads the database and reports the statuses.
+- Declaring packages resolve table names from their own configuration without querying the database.
 
 ---
 
