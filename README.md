@@ -110,6 +110,7 @@ Three rules that matter:
 ### Additional documentation
 
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
+- [GitHub Actions CI requirements](docs/GITHUB_CI.md)
 
 ## Tests and coverage
 
