@@ -102,7 +102,6 @@ Three rules that matter:
 - [Changelog](docs/CHANGELOG.md)
 - [Upgrading](docs/UPGRADING.md)
 - [Release](docs/RELEASE.md)
-- [GitHub Actions CI requirements](docs/GITHUB_CI.md)
 - [Security](docs/SECURITY.md)
 - [Engram](docs/ENGRAM.md)
 - [Spec-driven development](docs/SPEC-DRIVEN-DEVELOPMENT.md)
@@ -111,6 +110,7 @@ Three rules that matter:
 ### Additional documentation
 
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
+- [GitHub Actions CI requirements](docs/GITHUB_CI.md)
 
 ## Tests and coverage
 
